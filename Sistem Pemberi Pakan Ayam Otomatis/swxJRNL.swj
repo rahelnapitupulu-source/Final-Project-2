@@ -1,0 +1,1057 @@
+' ******************************************************************************
+' swxJRNL.swj - journal recorded on 05/11/25 by USER
+' *****************************************************************************
+Dim swApp As Object
+
+Dim Part As Object
+Dim boolstatus As Boolean
+Dim longstatus As Long, longwarnings As Long
+
+Sub main()
+
+Set swApp = Application.SldWorks
+
+swApp.ActivateDoc2 "esp32 yang jadi.SLDASM", False, longstatus
+Set Part = swApp.ActiveDoc
+Set Part = swApp.ActiveDoc
+Dim myModelView As Object
+Set myModelView = Part.ActiveView
+myModelView.FrameLeft = 0
+myModelView.FrameTop = 0
+Set myModelView = Part.ActiveView
+myModelView.FrameState = swWindowState_e.swWindowMaximized
+Set myModelView = Part.ActiveView
+myModelView.FrameState = swWindowState_e.swWindowMaximized
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.2606959130349807974, -0.1360277231451253732
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.05213918260699616086, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01390378202853230841, 0
+
+' Roll View
+Dim swModelView As Object
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.04866323709986308116, 0.4005260737050913566
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.007557095730284743053
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0, -0.007557095730284743053, -0.005967958488830693575, 0.02537658239083690967, 0.05142251869909854334
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0, -0.02267128719085423003, -0.005967958488830693575, 0.02537658239083690967, 0.05142251869909854334
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0, -0.07557095730284742185, -0.005967958488830693575, 0.02537658239083690967, 0.05142251869909854334
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0, -0.06801386157256268661, -0.005967958488830693575, 0.02537658239083690967, 0.05142251869909854334
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0, -0.08312805303313217098, -0.005967958488830693575, 0.02537658239083690967, 0.05142251869909854334
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0.003475945507133077102, -0.04534257438170846005, -0.005967958488830693575, 0.02537658239083690967, 0.05142251869909854334
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0, -0.03778547865142371093, -0.005967958488830693575, 0.02537658239083690967, 0.05142251869909854334
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0, -0.03022838292113897221, -0.005967958488830693575, 0.02537658239083690967, 0.05142251869909854334
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0, -0.007557095730284743053, -0.005967958488830693575, 0.02537658239083690967, 0.05142251869909854334
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0, -0.04534257438170846005, -0.005967958488830693575, 0.02537658239083690967, 0.05142251869909854334
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0.003475945507133077102, -0.06801386157256268661, -0.005967958488830693575, 0.02537658239083690967, 0.05142251869909854334
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0.01390378202853230841, -0.06801386157256268661, -0.005967958488830693575, 0.02537658239083690967, 0.05142251869909854334
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0.01042783652139923217, -0.06045676584227794442, -0.005967958488830693575, 0.02537658239083690967, 0.05142251869909854334
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0.01390378202853230841, -0.0528996701119931953, -0.005967958488830693575, 0.02537658239083690967, 0.05142251869909854334
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0.006951891014266154203, -0.01511419146056948611, -0.005967958488830693575, 0.02537658239083690967, 0.05142251869909854334
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01737972753566538464, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.03128350956419769652, 0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.03475945507133076928, 0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02433161854993154058, 0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02085567304279846435, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02085567304279846435, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02433161854993154058, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02780756405706461681, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02433161854993154058, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01390378202853230841, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.006951891014266154203, 0
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01042783652139923217, 0
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0, -0.007557095730284743053, -0.004672703682160772587, 0.02763369153916528376, 0.04603093347671460833
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0, -0.03778547865142371093, -0.004672703682160772587, 0.02763369153916528376, 0.04603093347671460833
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0, -0.1057993402239863906, -0.004672703682160772587, 0.02763369153916528376, 0.04603093347671460833
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0.006951891014266154203, -0.1435848188754101085, -0.004672703682160772587, 0.02763369153916528376, 0.04603093347671460833
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0.006951891014266154203, -0.06801386157256268661, -0.004672703682160772587, 0.02763369153916528376, 0.04603093347671460833
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint 0.003475945507133077102, -0.01511419146056948611, -0.004672703682160772587, 0.02763369153916528376, 0.04603093347671460833
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003475945507133077102, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.06801386157256268661
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.006951891014266154203, 0.06801386157256268661
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.007557095730284743053
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.06951891014266153856, -0.3778547865142371509
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01737972753566538464, -0.09824224449370165535
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01042783652139923217, -0.06045676584227794442
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01390378202853230841, -0.1057993402239863906
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01390378202853230841, -0.08312805303313217098
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.006951891014266154203, -0.06801386157256268661
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01042783652139923217, -0.06045676584227794442
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.006951891014266154203, -0.01511419146056948611
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003475945507133077102, -0.02267128719085423003
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02433161854993154058, 0.1964844889874033107
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01390378202853230841, 0.06801386157256268661
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01042783652139923217, 0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01737972753566538464, 0.06045676584227794442
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01042783652139923217, 0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01390378202853230841, 0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02085567304279846435, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02433161854993154058, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02085567304279846435, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02085567304279846435, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02780756405706461681, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02780756405706461681, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02085567304279846435, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01042783652139923217, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.007557095730284743053
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint -0.003475945507133077102, 0, 0.02995821542930343639, 0.02617658239074671656, 0.04819672635363758673
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint -0.07299485564979461827, 0.04534257438170846005, 0.02995821542930343639, 0.02617658239074671656, 0.04819672635363758673
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint -0.07647080115692769797, 0.06045676584227794442, 0.02995821542930343639, 0.02617658239074671656, 0.04819672635363758673
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint -0.04866323709986308116, 0.06045676584227794442, 0.02995821542930343639, 0.02617658239074671656, 0.04819672635363758673
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint -0.02780756405706461681, 0.03022838292113897221, 0.02995821542930343639, 0.02617658239074671656, 0.04819672635363758673
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint -0.01737972753566538464, 0.03022838292113897221, 0.02995821542930343639, 0.02617658239074671656, 0.04819672635363758673
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint -0.01042783652139923217, 0.007557095730284743053, 0.02995821542930343639, 0.02617658239074671656, 0.04819672635363758673
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutPoint -0.003475945507133077102, 0.007557095730284743053, 0.02995821542930343639, 0.02617658239074671656, 0.04819672635363758673
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01042783652139923217, -0.1133564359542711536
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003475945507133077102, -0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.06801386157256268661
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01042783652139923217, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.01511419146056948611
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.006951891014266154203, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.006951891014266154203, 0
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, -0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.006951891014266154203, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01390378202853230841, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02433161854993154058, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01390378202853230841, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.006951891014266154203, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01042783652139923217, -0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01042783652139923217, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02433161854993154058, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.03475945507133076928, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02780756405706461681, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01737972753566538464, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.006951891014266154203, 0.007557095730284743053
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003475945507133077102, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.006951891014266154203, -0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01390378202853230841, -0.06045676584227794442
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01390378202853230841, -0.0906851487634169201
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01390378202853230841, -0.06045676584227794442
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.006951891014266154203, -0.08312805303313217098
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01042783652139923217, -0.07557095730284742185
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.006951891014266154203, -0.06045676584227794442
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.006951891014266154203, -0.07557095730284742185
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.006951891014266154203, -0.07557095730284742185
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01042783652139923217, -0.09824224449370165535
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.006951891014266154203, -0.08312805303313217098
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003475945507133077102, -0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003475945507133077102, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003475945507133077102, -0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01737972753566538464, -0.0906851487634169201
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01390378202853230841, -0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01737972753566538464, -0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.03475945507133076928, -0.07557095730284742185
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02780756405706461681, -0.06045676584227794442
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01390378202853230841, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02085567304279846435, -0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01390378202853230841, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01390378202853230841, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02433161854993154058, -0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01737972753566538464, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01390378202853230841, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01737972753566538464, 0.06045676584227794442
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01390378202853230841, 0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.006951891014266154203, 0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.006951891014266154203, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.006951891014266154203, 0.06801386157256268661
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003475945507133077102, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01042783652139923217, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01042783652139923217, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.03128350956419769652, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.03128350956419769652, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02433161854993154058, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01390378202853230841, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01737972753566538464, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02433161854993154058, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.03823540057846384899, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02433161854993154058, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01390378202853230841, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01737972753566538464, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01042783652139923217, -0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01737972753566538464, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02085567304279846435, -0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01390378202853230841, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01042783652139923217, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003475945507133077102, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.07557095730284742185
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.1133564359542711536
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.1360277231451253732
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.1738132017965490772
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.1738132017965490772
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.1813702975268338402
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01390378202853230841, 0.2493841590993965129
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01737972753566538464, 0.2796125420205354817
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.03475945507133076928, 0.3098409249416744782
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01390378202853230841, 0.166256106066264342
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01737972753566538464, 0.1511419146056948437
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02433161854993154058, 0.1435848188754101085
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02433161854993154058, 0.166256106066264342
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02085567304279846435, 0.0906851487634169201
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.03475945507133076928, 0.1057993402239863906
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.05561512811412923363, 0.128470627414840638
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.03823540057846384899, 0.08312805303313217098
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.05561512811412923363, 0.1209135316845558888
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.05561512811412923363, 0.1209135316845558888
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.05561512811412923363, 0.1133564359542711536
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.07994674666406077768, 0.1511419146056948437
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.09385052869259308261, 0.1511419146056948437
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.06604296463552845886, 0.08312805303313217098
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.07647080115692769797, 0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.05909107362126231333, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.03475945507133076928, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.05561512811412923363, -0.07557095730284742185
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.05213918260699616086, -0.0906851487634169201
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.03128350956419769652, -0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01390378202853230841, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01042783652139923217, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01390378202853230841, -0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01042783652139923217, -0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, -0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.09824224449370165535
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.07557095730284742185
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003475945507133077102, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003475945507133077102, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02780756405706461681, -0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02085567304279846435, -0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.006951891014266154203, 0
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.2259364579636500003, -0.007557095730284743053
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.006951891014266154203, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02780756405706461681, -0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.03475945507133076928, -0.07557095730284742185
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.03128350956419769652, -0.1133564359542711536
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01737972753566538464, -0.1057993402239863906
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.006951891014266154203, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01390378202853230841, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.1077543107211253876, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.07994674666406077768, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.05213918260699616086, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.03823540057846384899, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.04171134608559692869, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.04171134608559692869, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.04518729159273000145, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.03475945507133076928, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.03128350956419769652, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01737972753566538464, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02780756405706461681, -0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01042783652139923217, -0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01737972753566538464, -0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.01511419146056948611
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.09385052869259308261, -0.5516679883107862281
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01737972753566538464, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01042783652139923217, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.04518729159273000145, -0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.05213918260699616086, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.06951891014266153856, 0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.05561512811412923363, 0.0906851487634169201
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02780756405706461681, 0.09824224449370165535
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01737972753566538464, 0.09824224449370165535
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01737972753566538464, 0.0906851487634169201
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01042783652139923217, 0.06801386157256268661
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01042783652139923217, 0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02780756405706461681, 0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.04518729159273000145, 0.08312805303313217098
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.03475945507133076928, 0.06801386157256268661
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01737972753566538464, 0.03022838292113897221
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.1216580927496577064, 0.2720554462902507464
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.006951891014266154203, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003475945507133077102, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.006951891014266154203, -0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.006951891014266154203, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.006951891014266154203, -0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01390378202853230841, -0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.006951891014266154203, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.006951891014266154203, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003475945507133077102, 0.007557095730284743053
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+
+' Save
+Dim swErrors As Long
+Dim swWarnings As Long
+boolstatus = Part.Save3(1, swErrors, swWarnings)
+Set Part = swApp.ActiveDoc
+Set myModelView = Part.ActiveView
+myModelView.FrameLeft = 0
+myModelView.FrameTop = 33
+Set myModelView = Part.ActiveView
+myModelView.FrameState = swWindowState_e.swWindowMaximized
+swApp.ActivateDoc2 "rtc 321.SLDPRT", False, longstatus
+Set Part = swApp.ActiveDoc
+Set myModelView = Part.ActiveView
+myModelView.FrameState = swWindowState_e.swWindowMaximized
+
+' Save
+boolstatus = Part.Save3(1, swErrors, swWarnings)
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.1046052447258714185, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.06492739327812709071, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01803538702170197003, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.007214154808680787664, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.007214154808680787664, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01442830961736157533, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.03246369663906354536, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01803538702170197003, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01082123221302118063, 0
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02524954183038275596, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02885661923472315066, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02885661923472315066, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.04689200625642511722, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02885661923472315066, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02885661923472315066, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01082123221302118063, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003607077404340393832, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.007214154808680787664, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.007214154808680787664, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01082123221302118063, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01803538702170197003, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.04328492885208472252, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02524954183038275596, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.03607077404340394006, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02524954183038275596, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.007214154808680787664, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01442830961736157533, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.007214154808680787664, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02164246442604236126, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02885661923472315066, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02524954183038275596, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02164246442604236126, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01803538702170197003, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01442830961736157533, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01803538702170197003, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01082123221302118063, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.007214154808680787664, -0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.007214154808680787664, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.007214154808680787664, -0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.007214154808680787664, -0.0906851487634169201
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003607077404340393832, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003607077404340393832, -0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01082123221302118063, -0.0906851487634169201
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.03246369663906354536, -0.1435848188754101085
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01803538702170197003, -0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.03246369663906354536, -0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02885661923472315066, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.07574862549114827481, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.05410616106510591355, 0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.06132031587378670295, 0.1057993402239863906
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02164246442604236126, 0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01803538702170197003, 0.07557095730284742185
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01442830961736157533, 0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003607077404340393832, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003607077404340393832, 0.06045676584227794442
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01082123221302118063, 0.06801386157256268661
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003607077404340393832, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003607077404340393832, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.007214154808680787664, 0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01442830961736157533, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003607077404340393832, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02164246442604236126, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003607077404340393832, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01082123221302118063, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02164246442604236126, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01082123221302118063, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01442830961736157533, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01442830961736157533, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003607077404340393832, 0
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+
+' Open
+Set Part = swApp.OpenDoc6("C:\Users\USER\Downloads\CASEPA2\k.pcb.SLDPRT", 1, 0, "", longstatus, longwarnings)
+Set Part = swApp.ActiveDoc
+Set myModelView = Part.ActiveView
+myModelView.FrameLeft = 0
+myModelView.FrameTop = 33
+Set myModelView = Part.ActiveView
+myModelView.FrameState = swWindowState_e.swWindowMaximized
+swApp.ActivateDoc2 "k.pcb.SLDPRT", False, longstatus
+Set Part = swApp.ActiveDoc
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003607077404340393832, -0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003607077404340393832, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003607077404340393832, -0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003607077404340393832, -0.2040415847176880737
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01803538702170197003, -0.1360277231451253732
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.007214154808680787664, -0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003607077404340393832, -0.01511419146056948611
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+boolstatus = Part.Extension.SelectByRay(-0.1381270903009408357, 0.02158886682951788316, -0.01677326502147025167, 0.6164113723577093751, -0.3824095194835455125, 0.6883313006368730891, 0.001340097454758517031, 2, False, 0, 0)
+Part.ActivateSelectedFeature
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02885661923472315066, 0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.03967785144774433476, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02164246442604236126, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.03246369663906354536, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02885661923472315066, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.06132031587378670295, 0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.03967785144774433476, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02164246442604236126, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02885661923472315066, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.03246369663906354536, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01082123221302118063, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.007214154808680787664, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.007214154808680787664, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003607077404340393832, 0
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01082123221302118063, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.05049908366076551192, 0.08312805303313217098
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.03607077404340394006, 0.07557095730284742185
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.05771323846944630132, 0.08312805303313217098
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01803538702170197003, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01442830961736157533, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.007214154808680787664, 0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.007214154808680787664, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.007214154808680787664, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.007214154808680787664, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.003607077404340393832, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01442830961736157533, 0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02885661923472315066, 0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.05049908366076551192, 0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.06492739327812709071, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.06492739327812709071, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.05771323846944630132, -0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.02885661923472315066, -0.0528996701119931953
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01803538702170197003, -0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0.01082123221302118063, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.007214154808680787664, -0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.04689200625642511722, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.06132031587378670295, 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02164246442604236126, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02524954183038275596, 0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02885661923472315066, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.01803538702170197003, 0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02164246442604236126, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.04328492885208472252, 0.04534257438170846005
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.03607077404340394006, 0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.02885661923472315066, 0.03022838292113897221
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.03022838292113897221
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.01511419146056948611
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter -0.003607077404340393832, -0.03778547865142371093
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.02267128719085423003
+Set myModelView = Part.ActiveView
+myModelView.RotateAboutCenter 0, -0.007557095730284743053
+
+' Roll View
+Set swModelView = Part.ActiveView
+swModelView.RollBy 0
+Part.ClearSelection2 True
+swApp.ExitApp
+End Sub
